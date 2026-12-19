@@ -32,7 +32,7 @@
       "name": "Do you work with businesses outside Florida?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We work remotely with businesses across the United States. On-site visits are available in [ONSITE AREA]."
+        "text": "Yes. We work remotely with businesses across the United States."
       }
     },
     {
@@ -56,7 +56,7 @@
       "name": "Do I have to sign a long contract?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "One-time assessments, ad-hoc support and one-off projects need no ongoing contract. Plan terms are set out in your quote: [CONTRACT TERMS]."
+        "text": "One-time assessments, ad-hoc support and one-off projects need no ongoing contract. Plan terms are set out in your quote."
       }
     },
     {
@@ -88,7 +88,7 @@
       "name": "How quickly can you help if something goes wrong?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Call 800 909 9466 or send us a message. We aim to reply within [RESPONSE TIME]."
+        "text": "Call 800 909 9466 or send us a message. We reply as quickly as we can."
       }
     },
     {
@@ -96,7 +96,7 @@
       "name": "What is your refund policy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is set out in full on our Refund Policy page. In short: [REFUND SUMMARY]."
+        "text": "It is set out in full on our Refund Policy page."
       }
     },
     {

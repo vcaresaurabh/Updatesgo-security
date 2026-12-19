@@ -10,8 +10,6 @@
       "name": "UPDATESGO Network",
       "legalName": "UPDATESGO NETWORK LLC",
       "url": "https://updatesgo.network/",
-      "logo": "https://updatesgo.network/[LOGO FILE].png",
-      "image": "https://updatesgo.network/[OG IMAGE 1200x630].png",
       "description": "Cybersecurity, managed IT and compliance services for small and mid-sized US businesses.",
       "telephone": "+18009099466",
       "email": "support@updatesgo.network",
@@ -23,22 +21,10 @@
         "postalCode": "33602",
         "addressCountry": "US"
       },
-      "openingHours": "[YOUR HOURS, e.g. Mo-Fr 09:00-18:00]",
       "areaServed": {
         "@type": "Country",
         "name": "US"
       },
-      "foundingDate": "[YEAR]",
-      "founder": {
-        "@type": "Person",
-        "name": "[NAME]",
-        "jobTitle": "[TITLE]"
-      },
-      "sameAs": [
-        "[LinkedIn URL]",
-        "[Facebook URL]",
-        "[X URL]"
-      ],
       "parentOrganization": {
         "@type": "Organization",
         "name": "UPDATESGO NETWORK LLC",

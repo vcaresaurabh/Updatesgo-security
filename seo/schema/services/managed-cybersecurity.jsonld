@@ -39,7 +39,7 @@
       "name": "What hours do you monitor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our monitoring hours are [YOUR MONITORING HOURS]. We agree response times with you in writing before we start."
+        "text": "We agree monitoring hours and response times with you in writing before we start."
       }
     },
     {

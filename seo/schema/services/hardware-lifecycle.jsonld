@@ -49,14 +49,6 @@
         "@type": "Answer",
         "text": "We wipe the data, give you written confirmation and then recycle or resell the device as agreed with you."
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Which brands do you supply?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We supply [HARDWARE BRANDS]."
-      }
     }
   ]
 }

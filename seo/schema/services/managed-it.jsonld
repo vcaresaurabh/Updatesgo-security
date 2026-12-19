@@ -39,7 +39,7 @@
       "name": "Do you come on site?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most work is done remotely. On-site visits are available in [ONSITE AREA]."
+        "text": "Most work is done remotely."
       }
     },
     {
@@ -47,7 +47,7 @@
       "name": "What are your support hours?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our support hours are [YOUR HOURS]. Support levels (Email-only, Basic, Standard and VIP) are listed on our pricing page."
+        "text": "Our support hours are Mon–Sat, 9 AM to 6 PM. Support levels (Email-only, Basic, Standard and VIP) are listed on our pricing page."
       }
     },
     {
