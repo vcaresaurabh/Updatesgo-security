@@ -1,17 +1,16 @@
 # UPDATESGO Network
 
-> UPDATESGO Network is a cybersecurity, managed IT and compliance service for small and mid-sized US businesses. It is a service of UPDATESGO LLC. One-time security assessments have set prices; ongoing protection plans are quoted for each business.
+> UPDATESGO Network is a cybersecurity, managed IT and compliance service for small and mid-sized US businesses. It is a service of UPDATESGO NETWORK LLC. One-time security assessments have set prices; ongoing protection plans are quoted for each business.
 
 ## Company facts
 - Brand: UPDATESGO Network
-- Legal entity: UPDATESGO LLC (United States)
+- Legal entity: UPDATESGO NETWORK LLC (United States)
 - Website: https://updatesgo.network
-- Address: 4243 Doral Drive, Muskegon, MI 49442-6814, USA
-- Phone: +1 810 584 0286
-- Email: support@updatesgo.com
+- Address: 201 East Kennedy Boulevard, Tampa, FL, 33602, USA
+- Phone: 800 909 9466
+- Email: support@updatesgo.network
 - Business hours: [YOUR HOURS]
 - Service area: United States (remote, plus on-site in [ONSITE AREA])
-- Sister brand: updatesgo.com (IT consulting and digital marketing, same company)
 
 ## Managed Compliance
 URL: https://updatesgo.network/services/managed-compliance/
@@ -546,9 +545,9 @@ Q: What does UPDATESGO Network do?
 A: We protect small and mid-sized US businesses from hackers and IT problems. That covers managed cybersecurity, managed IT, cloud security, device management and help meeting rules such as SOC 2, HIPAA and the FTC Safeguards Rule.
 
 Q: Who is behind UPDATESGO Network?
-A: UPDATESGO Network is a service of UPDATESGO LLC, a US company based at 4243 Doral Drive, Muskegon, Michigan. Our sister brand, updatesgo.com, offers IT consulting and digital marketing.
+A: UPDATESGO Network is a service of UPDATESGO NETWORK LLC, a US company based at Tampa, Florida.
 
-Q: Do you work with businesses outside Michigan?
+Q: Do you work with businesses outside Florida?
 A: Yes. We work remotely with businesses across the United States. On-site visits are available in [ONSITE AREA].
 
 Q: How much does it cost?
@@ -570,7 +569,7 @@ Q: Will this slow down my computers or website?
 A: It should not. We pick lightweight tools and schedule heavier jobs, like scans and updates, outside your busy hours.
 
 Q: How quickly can you help if something goes wrong?
-A: Call +1 810 584 0286 or send us a message. We aim to reply within [RESPONSE TIME].
+A: Call 800 909 9466 or send us a message. We aim to reply within [RESPONSE TIME].
 
 Q: What is your refund policy?
 A: It is set out in full on our Refund Policy page. In short: [REFUND SUMMARY].

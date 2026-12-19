@@ -8,19 +8,19 @@
       ],
       "@id": "https://updatesgo.network/#organization",
       "name": "UPDATESGO Network",
-      "legalName": "UPDATESGO LLC",
+      "legalName": "UPDATESGO NETWORK LLC",
       "url": "https://updatesgo.network/",
       "logo": "https://updatesgo.network/[LOGO FILE].png",
       "image": "https://updatesgo.network/[OG IMAGE 1200x630].png",
       "description": "Cybersecurity, managed IT and compliance services for small and mid-sized US businesses.",
-      "telephone": "+1 810 584 0286",
-      "email": "support@updatesgo.com",
+      "telephone": "+18009099466",
+      "email": "support@updatesgo.network",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "4243 Doral Drive",
-        "addressLocality": "Muskegon",
-        "addressRegion": "MI",
-        "postalCode": "49442-6814",
+        "streetAddress": "201 East Kennedy Boulevard",
+        "addressLocality": "Tampa",
+        "addressRegion": "FL",
+        "postalCode": "33602",
         "addressCountry": "US"
       },
       "openingHours": "[YOUR HOURS, e.g. Mo-Fr 09:00-18:00]",
@@ -35,15 +35,14 @@
         "jobTitle": "[TITLE]"
       },
       "sameAs": [
-        "https://updatesgo.com",
         "[LinkedIn URL]",
         "[Facebook URL]",
         "[X URL]"
       ],
       "parentOrganization": {
         "@type": "Organization",
-        "name": "UPDATESGO LLC",
-        "legalName": "UPDATESGO LLC"
+        "name": "UPDATESGO NETWORK LLC",
+        "legalName": "UPDATESGO NETWORK LLC"
       }
     },
     {

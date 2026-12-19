@@ -261,9 +261,9 @@ function finish(html) {
   html = html.replace(/<div style="position: relative">(\s*<button type="button" class="ug-navlink" aria-expanded)/, '<div class="ug-mega" style="position: relative">$1');
   // forms: real submit buttons; site.js opens the visitor's email app with the details filled in
   html = html.replace(/<form ([\s\S]*?)<\/form>/g, (m) => m
-    .replace('<form ', '<form data-mailto="support@updatesgo.com" ')
+    .replace('<form ', '<form data-mailto="support@updatesgo.network" ')
     .replace(/<button type="button" class="ug-primary/, '<button type="submit" class="ug-primary')
-    .replace(/<\/form>$/, '<p class="ug-form-note" role="status" hidden>Your email app should now be open with your message ready to send. If it did not open, email support@updatesgo.com or call +1 810 584 0286.</p></form>'));
+    .replace(/<\/form>$/, '<p class="ug-form-note" role="status" hidden>Your email app should now be open with your message ready to send. If it did not open, email support@updatesgo.network or call 800 909 9466.</p></form>'));
   return html;
 }
 

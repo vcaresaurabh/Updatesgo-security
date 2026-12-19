@@ -1,6 +1,6 @@
 # updatesgo.network
 
-Static website for UPDATESGO Network (a service of UPDATESGO LLC). Plain HTML, CSS and JavaScript, no framework and no server-side code.
+Static website for UPDATESGO Network (a service of UPDATESGO NETWORK LLC). Plain HTML, CSS and JavaScript, no framework and no server-side code.
 
 ## Deploy
 
@@ -34,7 +34,7 @@ Other hosts: upload the contents of `public/` to the web root instead (for examp
 ## Before going live
 
 - Replace every `[PLACEHOLDER]` in square brackets (hours, state of registration, founding year, reviews, social links). Find them with `grep -rno "\[[A-Z][^]]*\]" public --include=*.html`.
-- The contact forms open the visitor's email app addressed to support@updatesgo.com. To have the site send messages itself, add a form backend (a PHP mail script or a form service) and point the forms at it.
+- The contact forms open the visitor's email app addressed to support@updatesgo.network. To have the site send messages itself, add a form backend (a PHP mail script or a form service) and point the forms at it.
 
 ## Photos
 

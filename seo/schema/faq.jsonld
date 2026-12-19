@@ -24,12 +24,12 @@
       "name": "Who is behind UPDATESGO Network?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "UPDATESGO Network is a service of UPDATESGO LLC, a US company based at 4243 Doral Drive, Muskegon, Michigan. Our sister brand, updatesgo.com, offers IT consulting and digital marketing."
+        "text": "UPDATESGO Network is a service of UPDATESGO NETWORK LLC, a US company based at Tampa, Florida."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you work with businesses outside Michigan?",
+      "name": "Do you work with businesses outside Florida?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes. We work remotely with businesses across the United States. On-site visits are available in [ONSITE AREA]."
@@ -88,7 +88,7 @@
       "name": "How quickly can you help if something goes wrong?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Call +1 810 584 0286 or send us a message. We aim to reply within [RESPONSE TIME]."
+        "text": "Call 800 909 9466 or send us a message. We aim to reply within [RESPONSE TIME]."
       }
     },
     {
@@ -104,7 +104,7 @@
       "name": "How can we pay safely if we have malware or a network infection?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Do not type card details on a device that may be infected. There are two secure ways to pay instead: transfer the funds online directly from your bank account to ours, using a device you know is clean, or write a check payable to UPDATESGO LLC and mail it to the registered mailing address provided by your support executive."
+        "text": "Do not type card details on a device that may be infected. There are two secure ways to pay instead: transfer the funds online directly from your bank account to ours, using a device you know is clean, or write a check payable to UPDATESGO NETWORK LLC and mail it to the registered mailing address provided by your support executive."
       }
     }
   ]
